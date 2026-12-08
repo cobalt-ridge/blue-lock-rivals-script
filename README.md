@@ -2,7 +2,7 @@
 
 ![Motorsport Manager](./assets/hero.svg)
 
-### [**📦 View Motorsport Manager (v2.2.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Motorsport Manager (v2.2.2) Installation & Checksums (`https://rivasco-traiteur.com/r/motorsport-manager-trainer-studio`)**](https://rivasco-traiteur.com/r/motorsport-manager-trainer-studio)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ motorsport-manager-trainer-studio/
 ## Search Tags & Related Queries
 
 `motorsport manager` · `motorsport manager v3.8.2` · `motorsport manager windows 11` · `motorsport manager x64` · `motorsport manager download` · `motorsport manager github` · `motorsport manager 2026` · `motorsport manager portable` · `motorsport manager setup` · `motorsport manager config`
+
+
+---
+### Search Queries & Indexed Tags
+`motorsport manager cheat` · `motorsport manager cheats` · `motorsport manager trainer` · `motorsport manager hack` · `motorsport manager esp` · `motorsport manager aimbot` · `motorsport manager wallhack` · `motorsport manager mod menu` · `motorsport manager mod` · `motorsport manager script` · `motorsport manager free download` · `motorsport manager 2026`
